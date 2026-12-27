@@ -4,8 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#17120e">
-<title>Bunzaar Cafe | 3D Menu</title>
-<script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+<title>Bunzaar Cafe | Food Menu</title>
 <style>
 :root{color-scheme:dark;--gold:#e5ad38;--bg:#17120e;--card:#241c16;--muted:#c9b9a5;--line:#493726}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);color:#fff;font-family:Arial,sans-serif}
@@ -16,16 +15,13 @@
 .section-title{text-align:center;color:var(--gold);font-size:21px;margin:26px 0 0}
 .grid{max-width:1100px;margin:18px auto 28px;padding:0 14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:16px}
 .item{background:var(--card);border:1px solid var(--line);border-radius:17px;overflow:hidden;min-width:0}
-.viewer{height:230px;background:radial-gradient(circle,#493a2b,#211810);position:relative}
-model-viewer{width:100%;height:100%;--poster-color:transparent}
-.viewer-hint{position:absolute;bottom:8px;left:0;right:0;text-align:center;color:#e8d7bd;font-size:11px;pointer-events:none;text-shadow:0 1px 3px #000}
+.viewer{height:230px;background:#211810;position:relative;overflow:hidden}.viewer img{display:block;width:100%;height:100%;object-fit:cover}
 .item h2{font-size:19px;margin:14px 14px 5px}
 .price{color:var(--gold);font-weight:800;margin:0 14px 9px;font-size:15px}
 .desc{color:var(--muted);font-size:13px;line-height:1.5;margin:0 14px 14px;min-height:20px}
 .actions{display:flex;gap:9px;padding:0 12px 14px}
 .btn{flex:1;display:inline-flex;align-items:center;justify-content:center;text-align:center;text-decoration:none;padding:12px 8px;border:0;border-radius:10px;font-weight:bold;font-size:13px;background:var(--gold);color:#21170b;cursor:pointer;min-height:42px}
 .btn.alt{background:#236b45;color:white}
-.ar-message{display:none;margin:0 12px 14px;padding:10px 12px;border-radius:9px;background:#3a2d20;color:#f4dfbd;font-size:12px;line-height:1.5}
 .note{max-width:850px;margin:0 auto 28px;padding:0 16px;color:var(--muted);font-size:12px;line-height:1.6;text-align:center}
 .foot{text-align:center;padding:22px 14px;border-top:1px solid var(--line);color:var(--muted);font-size:12px}
 @media(max-width:480px){.hero{padding-top:27px}.viewer{height:215px}.grid{gap:13px}.actions{gap:7px}.btn{font-size:12px}}
@@ -35,107 +31,79 @@ model-viewer{width:100%;height:100%;--poster-color:transparent}
 <header class="hero">
   <div class="logo">BUNZAAR CAFE</div>
   <div class="sub">FRESH • TASTY • MADE FOR YOU</div>
-  <p class="intro">Explore our food in interactive 3D. Drag to rotate and pinch to zoom. You can browse the full menu even if Augmented Reality (AR) is not supported on your phone. Message us on WhatsApp to order.</p>
+  <p class="intro">Explore our menu and enjoy our food photography. Choose your favourite item and message us on WhatsApp to order.</p>
 </header>
 <h1 class="section-title">Our Menu</h1>
 <main class="grid">
 <article class="item">
   <div class="viewer">
-    <model-viewer src="zinger-burger.glb" camera-controls auto-rotate rotation-per-second="18deg" ar ar-modes="scene-viewer webxr" shadow-intensity="1" exposure="1" alt="3D Zinger Burger"></model-viewer>
-    <div class="viewer-hint">Drag to rotate • Pinch to zoom</div>
+    <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=85" alt="Real food photograph of a crispy chicken zinger burger" loading="lazy" decoding="async">
   </div>
   <h2>Zinger Burger</h2>
-  <div class="price">Price: To be added</div>
-  <p class="desc">Crispy chicken burger</p>
+  <div class="price">Rs. 320</div>
+  <p class="desc">Crispy chicken, fresh lettuce and cheese</p>
   <div class="actions">
-    <button class="btn ar-btn" type="button">View in AR</button>
-    <a class="btn alt" href="https://wa.me/923206850071?text=Assalam%20o%20Alaikum%2C%20Bunzaar%20Cafe.%20I%20want%20to%20order%3A%20Zinger%20Burger.%20Please%20confirm%20price%20and%20availability." target="_blank" rel="noopener">WhatsApp Order</a>
+    <a class="btn alt" href="https://wa.me/923206850071?text=Assalam%20o%20Alaikum%2C%20Bunzaar%20Cafe.%20I%20want%20to%20order%3A%20Zinger%20Burger%20-%20Rs.%20320.%20Please%20confirm%20availability." target="_blank" rel="noopener">WhatsApp Order</a>
   </div>
-  <p class="ar-message" role="status" aria-live="polite"></p>
-</article>\n<article class="item">
+</article>
+<article class="item">
   <div class="viewer">
-    <model-viewer src="chicken-shawarma.glb" camera-controls auto-rotate rotation-per-second="18deg" ar ar-modes="scene-viewer webxr" shadow-intensity="1" exposure="1" alt="3D Chicken Shawarma"></model-viewer>
-    <div class="viewer-hint">Drag to rotate • Pinch to zoom</div>
+    <img src="https://images.unsplash.com/photo-1529006557810-274b9b2fc783?auto=format&fit=crop&w=1200&q=85" alt="Real food photograph of chicken shawarma wrap" loading="lazy" decoding="async">
   </div>
   <h2>Chicken Shawarma</h2>
-  <div class="price">Price: To be added</div>
-  <p class="desc">Fresh chicken shawarma</p>
+  <div class="price">Small Rs. 170 | Large Rs. 220</div>
+  <p class="desc">Freshly prepared chicken shawarma</p>
   <div class="actions">
-    <button class="btn ar-btn" type="button">View in AR</button>
-    <a class="btn alt" href="https://wa.me/923206850071?text=Assalam%20o%20Alaikum%2C%20Bunzaar%20Cafe.%20I%20want%20to%20order%3A%20Chicken%20Shawarma.%20Please%20confirm%20price%20and%20availability." target="_blank" rel="noopener">WhatsApp Order</a>
+    <a class="btn alt" href="https://wa.me/923206850071?text=Assalam%20o%20Alaikum%2C%20Bunzaar%20Cafe.%20I%20want%20to%20order%3A%20Chicken%20Shawarma%20-%20Small%20Rs.%20170%20%2F%20Large%20Rs.%20220.%20Please%20confirm%20availability." target="_blank" rel="noopener">WhatsApp Order</a>
   </div>
-  <p class="ar-message" role="status" aria-live="polite"></p>
-</article>\n<article class="item">
+</article>
+<article class="item">
   <div class="viewer">
-    <model-viewer src="fries.glb" camera-controls auto-rotate rotation-per-second="18deg" ar ar-modes="scene-viewer webxr" shadow-intensity="1" exposure="1" alt="3D Fries"></model-viewer>
-    <div class="viewer-hint">Drag to rotate • Pinch to zoom</div>
+    <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=1200&q=85" alt="Real food photograph of golden crispy french fries" loading="lazy" decoding="async">
   </div>
   <h2>Fries</h2>
-  <div class="price">Price: To be added</div>
-  <p class="desc">Golden crispy fries</p>
+  <div class="price">Half Rs. 150 | Full Rs. 300</div>
+  <p class="desc">Golden, crispy fries</p>
   <div class="actions">
-    <button class="btn ar-btn" type="button">View in AR</button>
-    <a class="btn alt" href="https://wa.me/923206850071?text=Assalam%20o%20Alaikum%2C%20Bunzaar%20Cafe.%20I%20want%20to%20order%3A%20Fries.%20Please%20confirm%20price%20and%20availability." target="_blank" rel="noopener">WhatsApp Order</a>
+    <a class="btn alt" href="https://wa.me/923206850071?text=Assalam%20o%20Alaikum%2C%20Bunzaar%20Cafe.%20I%20want%20to%20order%3A%20Fries%20-%20Half%20Rs.%20150%20%2F%20Full%20Rs.%20300.%20Please%20confirm%20availability." target="_blank" rel="noopener">WhatsApp Order</a>
   </div>
-  <p class="ar-message" role="status" aria-live="polite"></p>
-</article>\n<article class="item">
+</article>
+<article class="item">
   <div class="viewer">
-    <model-viewer src="cold-drink.glb" camera-controls auto-rotate rotation-per-second="18deg" ar ar-modes="scene-viewer webxr" shadow-intensity="1" exposure="1" alt="3D Cold Drinks"></model-viewer>
-    <div class="viewer-hint">Drag to rotate • Pinch to zoom</div>
+    <img src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=1200&q=85" alt="Real photograph of chilled soft drinks" loading="lazy" decoding="async">
   </div>
   <h2>Cold Drinks</h2>
-  <div class="price">Price: To be added</div>
-  <p class="desc">Chilled drink</p>
+  <div class="price">Next Cola 345ml Rs. 60 | Pepsi / Dew 345ml Rs. 80</div>
+  <p class="desc">Chilled 345ml drinks</p>
   <div class="actions">
-    <button class="btn ar-btn" type="button">View in AR</button>
-    <a class="btn alt" href="https://wa.me/923206850071?text=Assalam%20o%20Alaikum%2C%20Bunzaar%20Cafe.%20I%20want%20to%20order%3A%20Cold%20Drinks.%20Please%20confirm%20price%20and%20availability." target="_blank" rel="noopener">WhatsApp Order</a>
+    <a class="btn alt" href="https://wa.me/923206850071?text=Assalam%20o%20Alaikum%2C%20Bunzaar%20Cafe.%20I%20want%20to%20order%3A%20Cold%20Drinks%20-%20Next%20Cola%20345ml%20Rs.%2060%3B%20Pepsi%20%2F%20Dew%20345ml%20Rs.%2080.%20Please%20confirm%20availability." target="_blank" rel="noopener">WhatsApp Order</a>
   </div>
-  <p class="ar-message" role="status" aria-live="polite"></p>
-</article>\n\n<article class="item">
+</article>
+<article class="item">
   <div class="viewer">
-    <model-viewer src="egg-burger.glb" camera-controls auto-rotate rotation-per-second="18deg" ar ar-modes="scene-viewer webxr" shadow-intensity="1" exposure="1" alt="3D Egg Burger"></model-viewer>
-    <div class="viewer-hint">Drag to rotate • Pinch to zoom</div>
+    <img src="https://images.unsplash.com/photo-1553979459-d2229ba7433a?auto=format&fit=crop&w=1200&q=85" alt="Real food photograph of a fried egg burger" loading="lazy" decoding="async">
   </div>
   <h2>Egg Burger</h2>
-  <div class="price">Price: To be added</div>
-  <p class="desc">Egg burger</p>
+  <div class="price">Sada Rs. 150 | Double Anda Rs. 200</div>
+  <p class="desc">Fresh egg burger, made to order</p>
   <div class="actions">
-    <button class="btn ar-btn" type="button">View in AR</button>
-    <a class="btn alt" href="https://wa.me/923206850071?text=Assalam%20o%20Alaikum%2C%20Bunzaar%20Cafe.%20I%20want%20to%20order%3A%20Egg%20Burger.%20Please%20confirm%20price%20and%20availability." target="_blank" rel="noopener">WhatsApp Order</a>
+    <a class="btn alt" href="https://wa.me/923206850071?text=Assalam%20o%20Alaikum%2C%20Bunzaar%20Cafe.%20I%20want%20to%20order%3A%20Egg%20Burger%20-%20Sada%20Rs.%20150%20%2F%20Double%20Anda%20Rs.%20200.%20Please%20confirm%20availability." target="_blank" rel="noopener">WhatsApp Order</a>
   </div>
-  <p class="ar-message" role="status" aria-live="polite"></p>
-</article>\n<article class="item">
+</article>
+<article class="item">
   <div class="viewer">
-    <model-viewer src="zinger-shawarma.glb" camera-controls auto-rotate rotation-per-second="18deg" ar ar-modes="scene-viewer webxr" shadow-intensity="1" exposure="1" alt="3D Zinger Shawarma"></model-viewer>
-    <div class="viewer-hint">Drag to rotate • Pinch to zoom</div>
+    <img src="https://images.unsplash.com/photo-1561651823-34feb02250e4?auto=format&fit=crop&w=1200&q=85" alt="Real food photograph of crispy chicken shawarma wrap" loading="lazy" decoding="async">
   </div>
   <h2>Zinger Shawarma</h2>
-  <div class="price">Price: To be added</div>
-  <p class="desc">Crispy zinger shawarma</p>
+  <div class="price">Rs. 320</div>
+  <p class="desc">Crispy zinger chicken wrapped fresh</p>
   <div class="actions">
-    <button class="btn ar-btn" type="button">View in AR</button>
-    <a class="btn alt" href="https://wa.me/923206850071?text=Assalam%20o%20Alaikum%2C%20Bunzaar%20Cafe.%20I%20want%20to%20order%3A%20Zinger%20Shawarma.%20Please%20confirm%20price%20and%20availability." target="_blank" rel="noopener">WhatsApp Order</a>
+    <a class="btn alt" href="https://wa.me/923206850071?text=Assalam%20o%20Alaikum%2C%20Bunzaar%20Cafe.%20I%20want%20to%20order%3A%20Zinger%20Shawarma%20-%20Rs.%20320.%20Please%20confirm%20availability." target="_blank" rel="noopener">WhatsApp Order</a>
   </div>
-  <p class="ar-message" role="status" aria-live="polite"></p>
 </article>
 </main>
-<p class="note">3D viewing works without AR: use your finger to rotate the model and pinch to zoom. AR placement requires a compatible phone, browser and AR service. If your device does not support AR, the menu and WhatsApp ordering will still work normally. Prices will be added once confirmed by Bunzaar Cafe.</p>
+<p class="note">Menu prices are shown in Pakistani Rupees (PKR). Product photographs are illustrative; actual presentation may vary. Contact us on WhatsApp to confirm availability and place your order.</p>
 <footer class="foot">Bunzaar Cafe • Thank you for visiting!</footer>
-<script>
-document.querySelectorAll(".item").forEach(card=>{
-  const viewer=card.querySelector("model-viewer");
-  const button=card.querySelector(".ar-btn");
-  const message=card.querySelector(".ar-message");
-  button.addEventListener("click",async()=>{
-    message.style.display="block";
-    if(viewer && viewer.canActivateAR){
-      try{await viewer.activateAR();message.textContent="Opening AR view…";}
-      catch(e){message.textContent="AR could not start on this device. You can still rotate and view the 3D model above.";}
-    }else{
-      message.textContent="AR is not supported on this phone or browser. No problem — rotate the 3D model above and use WhatsApp to place your order.";
-    }
-  });
-});
-</script>
+
 </body>
 </html>
